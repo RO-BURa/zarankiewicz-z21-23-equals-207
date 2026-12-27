@@ -1,0 +1,16 @@
+col8_75: excluded 530804 completions 0
+col9_82: excluded 85350 completions 0
+col10_88: excluded 966652 completions 0
+row9_76: excluded 9988 completions 0
+row10_82: excluded 2011 completions 0
+row11_87: excluded 188 completions 0
+s201_row9_76: excluded 9988 completions 0
+s201_row10_82: excluded 2011 completions 0
+s201_row11_87: excluded 188 completions 0
+col11_94: catalogue 13786, excluded 13786 completions 0
+row10 lists with a six-block (8 families): excluded 8 at weight 208, excluded 8 at weight 201
+h_col_00900: processed 11648 open 0
+h_col_01710: processed 430610 open 0
+h_col_02520: processed 2379359 open 0
+h_row_09100: processed 5487 open 8
+h_row_18010: processed 5197 open 0

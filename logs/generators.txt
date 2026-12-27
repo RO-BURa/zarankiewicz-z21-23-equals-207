@@ -1,0 +1,5 @@
+Main generator (ten_points, by five-, four- and smaller blocks) against small_points (adds one block at a time): identical sorted lists
+  9 points, 22 blocks, load >= 82: 85,350 families
+  9 points, 20 blocks, load >= 76: 9,988 families
+ 11 points, 20 blocks, load >= 87: 188 families
+For the longer lists see walk.txt.

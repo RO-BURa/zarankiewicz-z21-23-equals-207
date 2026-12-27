@@ -1,0 +1,7 @@
+225 minus two rows 207 21 x 23 constraints 114 violated 0
+225 minus one row 216 22 x 23 constraints 56 violated 0
+z21x22-k33/witness-201.txt 201 21 x 22 constraints 56 violated 0
+z21-k33/witness-193.txt 193 21 x 21 constraints 80 violated 0
+z20x21-k33/witness-185.txt 185 20 x 21 constraints 76 violated 0
+z18x19-k33/witness-156.txt 156 18 x 19 constraints 77 violated 0
+z23x24-k33/witness-230.txt 230 23 x 24 constraints 20 violated 0

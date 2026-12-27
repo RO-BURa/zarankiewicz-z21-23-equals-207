@@ -1,0 +1,2 @@
+row class sequences 1064 column sequences 487
+min eights 3 excess bound 0 pairs checked 36 not certified 0 max nodes 1 6 s

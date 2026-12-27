@@ -1,0 +1,4 @@
+points 10 total>=81: catalogue 721485, families reached 264307 (164211 different), missing 0
+points 8 total>=75: catalogue 530804, families reached 1125273 (424173 different), missing 0
+points 10 total>=88: catalogue 966652, families reached 276834 (179887 different), missing 0
+points 9 total>=81: catalogue 25039737, families reached 659585 (564225 different), missing 0

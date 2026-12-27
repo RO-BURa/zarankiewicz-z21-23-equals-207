@@ -1,0 +1,2 @@
+row 11 points, 20 blocks, load>=87: 188 marks; with 7 -clique: 0
+column 11 points, 22 blocks, load>=94: 13786 marks; with 7 -clique: 0
